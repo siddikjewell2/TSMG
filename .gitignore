@@ -1,0 +1,13 @@
+﻿*.exe
+*.pkg
+*.zip
+*.log
+__pycache__/
+venv/
+build/
+dist/
+Deepseek Project/*.exe
+Deepseek Project/*.zip
+Deepseek Project/*.pkg
+Deepseek Project/*/build/
+Deepseek Project/*/dist/

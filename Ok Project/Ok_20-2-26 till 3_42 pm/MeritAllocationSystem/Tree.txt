@@ -1,0 +1,46 @@
+MeritAllocationSystem/
+├── main.py
+├── config.py
+├── app.py
+├── utils.py
+├── bangla_render.py
+├── bijoy_converter.py
+├── font_manager.py
+├── deviation_rules.py
+├── reports.py
+├── constraints.py
+│
+├── auth/
+│   ├── __init__.py
+│   ├── users.py
+│   └── login_window.py
+│
+├── dialogs/
+│   ├── __init__.py
+│   ├── admin_panel.py
+│   ├── renewal_dialog.py
+│   ├── export_options_dialog.py
+│   ├── report_dialog.py
+│   ├── constraints_dialog.py
+│   └── trade_distribution_window.py
+│
+├── license/
+│   ├── __init__.py
+│   ├── license_manager.py
+│   ├── machine_id.py
+│   ├── tamper_log.py
+│   └── admin_tool.py
+│
+├── data_loader.py
+├── quota_loader.py
+├── trade_quota_loader.py
+├── allocator.py
+├── trade_allocator.py
+├── exporter.py
+├── dashboard.py
+├── main_dashboard.py
+│
+└── assets/
+    ├── one.png
+    ├── two.png
+    └── three.png

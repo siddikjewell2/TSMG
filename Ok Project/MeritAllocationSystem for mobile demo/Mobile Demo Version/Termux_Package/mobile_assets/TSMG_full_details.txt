@@ -1,0 +1,87 @@
+TSMG (Total Sum Multiple Grade) – Complete Detailed Description
+
+1. Introduction
+
+Total Sum Multiple Grade (TSMG) is an integrated evaluation system where
+multiple subjects, modules, or course marks are collectively analyzed to
+determine the final result, average score, and overall grade.
+
+This method is commonly used in educational institutions, training
+centers, professional certification programs, and workplace performance
+evaluations.
+
+2. Core Structure of TSMG
+
+TSMG is generally based on four main components:
+
+a)  Individual Marks
+b)  Credit / Weight
+c)  Total Sum
+d)  Final Grade Calculation
+
+3. Mathematical Formulas
+
+3.1 Simple Total Marks: Total Marks = Subject 1 + Subject 2 + Subject
+3 + …
+
+3.2 Weighted Total: Weighted Total = Sum of (Marks × Credit)
+
+3.3 Weighted Average: Weighted Average = Total (Marks × Credit) ÷ Total
+Credits
+
+4. Complete Example
+
+Assume there are 5 subjects:
+
+Subject Marks Credit Bangla 85 3 English 78 3 Mathematics 92 4 Science
+88 3 ICT 75 2
+
+Step 1: Weighted Calculation (85×3) + (78×3) + (92×4) + (88×3) + (75×2)
+= 255 + 234 + 368 + 264 + 150 = 1271
+
+Step 2: Total Credit 3 + 3 + 4 + 3 + 2 = 15
+
+Step 3: Weighted Average 1271 ÷ 15 = 84.73
+
+Final Result ≈ 85%
+
+5. Sample Grading Scale
+
+80–100 → A+ (GPA 4.00) 75–79 → A (3.75) 70–74 → A- (3.50) 65–69 → B+
+(3.25) 60–64 → B (3.00) 55–59 → B- (2.75) 50–54 → C+ (2.50) 45–49 → C
+(2.25) 40–44 → D (2.00) Below 40 → F (0.00)
+
+6. Application Areas
+
+• University result processing
+• Technical training evaluation
+• Corporate performance rating
+• Skill certification exams
+• Annual evaluation systems
+
+7. Advantages of TSMG
+
+• Balanced evaluation of multiple subjects
+• Accurate credit-based results
+• Transparent and precise calculation
+• Easy software automation
+• Effective for large dataset analysis
+
+8. Possible Limitations
+
+• Incorrect credit assignment may affect results
+• Not all subjects receive equal importance
+• May require human judgment in special cases
+
+9. Conclusion
+
+TSMG is a scientific, neutral, and effective evaluation system. It
+calculates final grades based on weighted results from multiple
+subjects. When properly implemented, it ensures accurate and unbiased
+performance analysis.
+
+------------------------------------------------------------------------
+
+Scrolling Banner Line for Software: TSMG – Smart Credit-Based Result &
+Grade Calculation System for Accurate and Automated Performance
+Evaluation.
